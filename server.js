@@ -62,4 +62,4 @@ io.on('connection', (socket) => {
   });
 });
 
-server.listen(4000, () => console.log('Game server on port 4000'));
+server.listen(4000, () => console.log('Game server on port 4000, Ok boi'));
